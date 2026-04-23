@@ -47,9 +47,7 @@ python -m http.server 5500
 
 ---
 
-## 📸 Screenshots
 
-*Add screenshots here to improve presentation*
 
 ---
 
